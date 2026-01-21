@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+#nav {
+    height: 35%;
+}
+#nav h1 {
+    font-size: 3rem;
+  background-color: black; 
+  color: white ;
+  height: 35%;
+   width: 100%; 
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  
+}
+
+.main {
+    width: 100%;
+    margin: 20x auto;
+    padding: 0 20px;
+}
+
+.main h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #000;
+}
+
+.items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.bed, .wardrobe {
+    text-align: center;
+    height: 60%;
+}
+
+.bed .wardrobe img{
+      height: 90%;
+      width: 50%;
+      border-radius: 30px;
+      margin-bottom: 12px;
+      object-fit: cover;
+}
+.bed .wardrobe h2 {
+    font-size: 1rem;
+}
+
+
+
+
+.bed .wardrobe p {
+    font-size: 1rem;
+}
+
+
+.footer {
+    font-size: 1.5rem;
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
